@@ -24,7 +24,33 @@ As a result, we need to use our bash scripts `./grunt` and `./gulp` to provide t
 
 # Build
 
-# Publish to NPM
+# Use [release-it](https://www.npmjs.com/package/release-it) to Publish to NPM and Release to GitHub
 
-# Release to GitHub
+xxxxx
 
+# Manually Publish to NPM
+
+```
+$> npm publish
+npm notice 📦  simple-typescript-library@0.0.1
+npm notice === Tarball Contents ===
+...
+npm notice 192B  dist/a.js
+npm notice 192B  dist/b.js
+npm notice 320B  dist/index.js
+npm notice 347B  index.html
+npm notice 1.0kB package.json
+npm notice === Tarball Details ===
+npm notice name:          simple-typescript-library
+npm notice version:       0.0.1
+npm notice filename:      simple-typescript-library-0.0.1.tgz
+...
+
+This operation requires a one-time password.
+Enter OTP: XXXXXXX
++ simple-typescript-library@0.0.1
+```
+
+# Manually Release to GitHub
+
+xxxx
