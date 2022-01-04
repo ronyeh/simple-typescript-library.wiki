@@ -1,3 +1,6 @@
+This document is also in the main repo: https://github.com/ronyeh/simple-typescript-library/wiki/Developer-Guide/
+
+
 # Clone
 
 ```bash
