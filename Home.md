@@ -1,3 +1,4 @@
 Welcome to the simple-typescript-library wiki!
 
-[[Developer Guide]]
+[[Developer's Guide]]
+[[Demos]]
