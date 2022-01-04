@@ -1,5 +1,6 @@
 This document is also in the main repo: https://github.com/ronyeh/simple-typescript-library/wiki/Developer-Guide/
 
+[I'm a relative reference to a repository file](../blob/main/docs/DevelopersGuide.md)
 
 # Clone
 
