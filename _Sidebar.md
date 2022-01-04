@@ -1,2 +1,3 @@
 [[Home]]
-[[Developer]]
+
+[[Developer Guide]]
