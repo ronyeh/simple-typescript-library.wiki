@@ -1,3 +1,1 @@
-[[Home]]
-***
- &copy; 2022 Ron B. Yeh
+[[Home]] &nbsp; &nbsp; | &nbsp; &nbsp; &copy; 2022 Ron B. Yeh
