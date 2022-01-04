@@ -51,6 +51,8 @@ Enter OTP: XXXXXXX
 + simple-typescript-library@0.0.1
 ```
 
+https://www.npmjs.com/package/simple-typescript-library
+
 # Manually Release to GitHub
 
 xxxx
