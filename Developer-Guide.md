@@ -17,6 +17,10 @@ npm install --global gulp-cli
 npm install --global grunt-cli
 ```
 
+This project exports a ES module, so our gulpfile / gruntfile use the `.cjs` file extension to indicate that it is a Common JS script.
+
+As a result, we need to use our bash scripts `./grunt` and `./gulp` to provide the correct path to the config file.
+
 
 # Build
 
