@@ -1,5 +1,3 @@
-# Developer's Guide
-
 [This document is also in the main repo.](../blob/main/docs/DevelopersGuide.md)
 
 # Clone
